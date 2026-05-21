@@ -1,4 +1,4 @@
-# Hi there, I'm Atanas👋
+# Hello there, I'm Atanas👋
 
 ### About Me
 🎓 **Student at Plovdiv University**, majoring in **Business and Information Technologies**.<br>
