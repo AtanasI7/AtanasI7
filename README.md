@@ -1,45 +1,38 @@
 # Hello there, I'm Atanas👋
 
-### About Me
+## Junior Python Backend Developer
 
-I am a **Business and Information Technologies** student at Plovdiv University, focused on **Python back-end development**.
-
-- Completed SoftUni courses in Python, OOP, PostgreSQL, Django and front-end basics
-- Build REST APIs with Django and Django REST Framework, with PostgreSQL as the database
-- Currently studying DevOps and exploring FastAPI, MongoDB and RabbitMQ through a [3D print farm project](https://github.com/AtanasI7/PrintFarm-Orchestrator)
-- Interested in software for **robotics and industrial automation**
-- Looking for an **internship or junior position**
+- 🎓 I'm majoring in **Business and Information Technologies** at **Plovdiv University**
+- 💻 Focused on back-end development with **Python**, **Django**, **Django REST Framework** and **PostgreSQL**
+- 📚 Completed courses at **SoftUni** in Python, OOP, databases, web and front-end basics
+- 🌱 Currently studying **DevOps** and exploring **FastAPI**, **MongoDB** and **RabbitMQ** in my [3D print farm project](https://github.com/AtanasI7/PrintFarm-Orchestrator)
+- 🤖 Interested in software for **robotics and industrial automation**
+- 🚀 Looking for an **internship or junior position**
 
 ---
 
-### Languages & Tools
+### 🛠️ Languages and Tools I know:
 
-**Languages**
+<p>
+  <img alt="Python" title="Python" width="32" height="32" src="icons/python.svg" />&nbsp;&nbsp;
+  <img alt="JavaScript" title="JavaScript" width="32" height="32" src="icons/javascript.svg" />&nbsp;&nbsp;
+  <img alt="HTML5" title="HTML5" width="32" height="32" src="icons/html5.svg" />&nbsp;&nbsp;
+  <img alt="CSS3" title="CSS3" width="32" height="32" src="icons/css3.svg" />&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/django-dark.svg" /><img alt="Django" title="Django" width="32" height="32" src="icons/django.svg" /></picture>&nbsp;&nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" width="32" height="32" src="icons/postgresql.svg" />&nbsp;&nbsp;
+  <img alt="Git" title="Git" width="32" height="32" src="icons/git.svg" />&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/github-dark.svg" /><img alt="GitHub" title="GitHub" width="32" height="32" src="icons/github.svg" /></picture>&nbsp;&nbsp;
+  <img alt="GitHub Actions" title="GitHub Actions" width="32" height="32" src="icons/githubactions.svg" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white)
+### 🌱 Currently learning:
 
-**Back-end and databases**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Currently learning**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Linux basics](https://img.shields.io/badge/Linux%20basics-333333?style=flat-square&logo=linux&logoColor=white)
+<p>
+  <img alt="FastAPI" title="FastAPI" width="32" height="32" src="icons/fastapi.svg" />&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/sqlalchemy-dark.svg" /><img alt="SQLAlchemy" title="SQLAlchemy" width="32" height="32" src="icons/sqlalchemy.svg" /></picture>&nbsp;&nbsp;
+  <img alt="MongoDB" title="MongoDB" width="32" height="32" src="icons/mongodb.svg" />&nbsp;&nbsp;
+  <img alt="RabbitMQ" title="RabbitMQ" width="32" height="32" src="icons/rabbitmq.svg" />&nbsp;&nbsp;
+  <img alt="Docker" title="Docker" width="32" height="32" src="icons/docker.svg" />&nbsp;&nbsp;
+  <img alt="pytest" title="pytest" width="32" height="32" src="icons/pytest.svg" />&nbsp;&nbsp;
+  <img alt="Linux" title="Linux" width="32" height="32" src="icons/linux.svg" />
+</p>
